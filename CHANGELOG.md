@@ -1,5 +1,9 @@
 # Changelog
 
+## [3.2.0]
+- Updated release package to **360TG Pro v3.2.0** (Windows 64-bit Portable).
+- Stability, performance, and anti-ban improvements.
+
 ## [3.0.0]
 - Portable Windows 64-bit release of 360TG Pro.
 - Unlimited multi-instance workspace management with ultra-low RAM and bandwidth usage.

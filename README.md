@@ -1,13 +1,13 @@
 <div align="center">
 
-# 360TG Pro v3.0.0 — All-in-One Telegram Bulk Sender, Mass DM, Group Scraper & TData/Session Converter
+# 360TG Pro v3.2.0 — All-in-One Telegram Bulk Sender, Mass DM, Group Scraper & TData/Session Converter
 
 **Multi-Instance · Ultra-Lightweight · Traffic-Saving · 1:1 Official Client Simulation**
 
 English | [简体中文](./README_CN.md) | [Русский](./README_RU.md)
 
 [![Platform](https://img.shields.io/badge/Platform-Windows%2064--bit%20Portable-0078D6?logo=windows)](../../releases)
-[![Version](https://img.shields.io/badge/Version-v3.0.0-blue)](../../releases)
+[![Version](https://img.shields.io/badge/Version-v3.2.0-blue)](../../releases)
 [![Release](https://img.shields.io/badge/Download-GitHub%20Releases-2ea44f?logo=github)](../../releases)
 [![Telegram Channel](https://img.shields.io/badge/TG%20Channel-%40tg360x-26A5E4?logo=telegram)](https://t.me/tg360x)
 [![Support](https://img.shields.io/badge/Support-%40tg360x2-26A5E4?logo=telegram)](https://t.me/tg360x2)
@@ -17,9 +17,9 @@ English | [简体中文](./README_CN.md) | [Русский](./README_RU.md)
 
 ---
 
-## 🖥️ 360TG Pro v3.0.0 Interface Preview
+## 🖥️ 360TG Pro v3.2.0 Interface Preview
 
-![360TG Pro v3.0.0 Telegram Bulk Sender Multi-Account Marketing Dashboard](./assets/preview_en.jpg)
+![360TG Pro v3.2.0 Telegram Bulk Sender Multi-Account Marketing Dashboard](./assets/preview_en.jpg)
 
 ---
 
@@ -54,7 +54,7 @@ English | [简体中文](./README_CN.md) | [Русский](./README_RU.md)
 
 ## 📥 Download & Quick Start (Windows 64-bit Portable)
 
-1. Go to [**GitHub Releases**](../../releases) and download the latest `360TG Pro v3.0.0` portable `.zip` package.
+1. Go to [**GitHub Releases**](../../releases) and download the latest `360TG Pro v3.2.0` portable archive.
 2. **Extract the entire archive** to a non-system drive (e.g., `D:\360TGPro\`) — do not run directly inside the archive preview window.
 3. Double-click the executable to launch (zero Python or Node.js installation required).
 4. Read the complete [**User Guide (EN)**](./docs/GUIDE_EN.md) | [**新手使用指南 (中文)**](./docs/GUIDE_CN.md).
@@ -73,7 +73,7 @@ A: Yes. By enabling the "Last message within" filter in the Member Scraper, 360T
 A: Yes. The built-in Converter re-signs accounts into fresh client sessions, supports 2FA updates, and removes other logged-in devices and Passkeys in one click.
 
 **Q: Do I need to install Python or configure any dependencies?**
-A: No. 360TG Pro v3.0.0 is a standalone portable Windows 64-bit desktop application — extract and run immediately.
+A: No. 360TG Pro v3.2.0 is a standalone portable Windows 64-bit desktop application — extract and run immediately.
 
 ---
 
