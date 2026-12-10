@@ -6,6 +6,7 @@
 
 English | [简体中文](./README_CN.md) | [Русский](./README_RU.md)
 
+[![Website](https://img.shields.io/badge/Official%20Website-sj.360tgpro.com-111827?logo=googlechrome&logoColor=white)](https://sj.360tgpro.com/)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2064--bit%20Portable-0078D6?logo=windows)](../../releases)
 [![Version](https://img.shields.io/badge/Version-v3.2.0-blue)](../../releases)
 [![Release](https://img.shields.io/badge/Download-GitHub%20Releases-2ea44f?logo=github)](../../releases)
@@ -79,6 +80,7 @@ A: No. 360TG Pro v3.2.0 is a standalone portable Windows 64-bit desktop applicat
 
 ## 📞 Official Contact & Licensing
 
+- **Official Website**: [https://sj.360tgpro.com/](https://sj.360tgpro.com/)
 - **Official Telegram Channel**: [@tg360x](https://t.me/tg360x)
 - **Customer Support**: [@tg360x2](https://t.me/tg360x2)
 - **Self-Service Purchase Bot**: [@tg360xbot](https://t.me/tg360xbot)

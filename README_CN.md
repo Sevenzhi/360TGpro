@@ -6,6 +6,7 @@
 
 [English](./README.md) | 简体中文 | [Русский](./README_RU.md)
 
+[![官方网站](https://img.shields.io/badge/官方网站-sj.360tgpro.com-111827?logo=googlechrome&logoColor=white)](https://sj.360tgpro.com/)
 [![Platform](https://img.shields.io/badge/运行平台-Windows%2064位绿色版-0078D6?logo=windows)](../../releases)
 [![Version](https://img.shields.io/badge/当前版本-v3.2.0-blue)](../../releases)
 [![Release](https://img.shields.io/badge/下载地址-GitHub%20Releases-2ea44f?logo=github)](../../releases)
@@ -79,6 +80,7 @@ A：不需要。本软件为 Windows 64位独立绿色便携版，完整解压�
 
 ## 📞 官方联系与购买
 
+- **官方网站**：[https://sj.360tgpro.com/](https://sj.360tgpro.com/)
 - **TG 官方频道**：[@tg360x](https://t.me/tg360x)
 - **TG 人工客服**：[@tg360x2](https://t.me/tg360x2)
 - **TG 自助购买机器人**：[@tg360xbot](https://t.me/tg360xbot)
