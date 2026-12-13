@@ -1,5 +1,10 @@
 # Changelog
 
+## [3.2.2]
+- Updated release package to **360TG Pro v3.2.2** (Windows 64-bit Portable).
+- Updated official website to `https://www.360tgpro.com/`.
+- Bug fixes, stability, and performance improvements.
+
 ## [3.2.0]
 - Updated release package to **360TG Pro v3.2.0** (Windows 64-bit Portable).
 - Stability, performance, and anti-ban improvements.

@@ -1,14 +1,14 @@
 <div align="center">
 
-# 360TG Pro v3.2.0 — Комбайн для Telegram: Рассылка, Инвайтер, Парсер и Конвертер TData/Session
+# 360TG Pro v3.2.2 — Комбайн для Telegram: Рассылка, Инвайтер, Парсер и Конвертер TData/Session
 
 **Мультиаккаунт · Максимальная производительность · Экономия трафика · Эмуляция официального клиента 1:1**
 
 [English](./README.md) | [简体中文](./README_CN.md) | Русский
 
-[![Website](https://img.shields.io/badge/Официальный%20сайт-sj.360tgpro.com-111827?logo=googlechrome&logoColor=white)](https://sj.360tgpro.com/)
+[![Website](https://img.shields.io/badge/Официальный%20сайт-www.360tgpro.com-111827?logo=googlechrome&logoColor=white)](https://www.360tgpro.com/)
 [![Platform](https://img.shields.io/badge/Платформа-Windows%2064--bit%20Portable-0078D6?logo=windows)](../../releases)
-[![Version](https://img.shields.io/badge/Версия-v3.2.0-blue)](../../releases)
+[![Version](https://img.shields.io/badge/Версия-v3.2.2-blue)](../../releases)
 [![Release](https://img.shields.io/badge/Скачать-GitHub%20Releases-2ea44f?logo=github)](../../releases)
 [![Telegram Channel](https://img.shields.io/badge/Канал%20TG-%40tg360x-26A5E4?logo=telegram)](https://t.me/tg360x)
 [![Support](https://img.shields.io/badge/Поддержка-%40tg360x2-26A5E4?logo=telegram)](https://t.me/tg360x2)
@@ -18,9 +18,9 @@
 
 ---
 
-## 🖥️ Интерфейс 360TG Pro v3.2.0
+## 🖥️ Интерфейс 360TG Pro v3.2.2
 
-![360TG Pro v3.2.0 Telegram Рассылка Инвайтер Парсер Интерфейс](./assets/preview_en.jpg)
+![360TG Pro v3.2.2 Telegram Рассылка Инвайтер Парсер Интерфейс](./assets/preview_en.jpg)
 
 ---
 
@@ -55,7 +55,7 @@
 
 ## 📥 Скачивание и быстрый старт (Windows 64-bit Portable)
 
-1. Перейдите в [**GitHub Releases**](../../releases) и скачайте архив `360TG Pro v3.2.0`.
+1. Перейдите в [**GitHub Releases**](../../releases) и скачайте архив `360TG Pro v3.2.2`.
 2. **Полностью распакуйте архив** в отдельную папку (например, `D:\360TGPro\`) — не запускайте программу прямо из окна архиватора.
 3. Запустите исполняемый файл (установка Python или Node.js не требуется).
 4. Подробное руководство: [**User Guide (EN)**](./docs/GUIDE_EN.md) | [**新手使用指南 (中文)**](./docs/GUIDE_CN.md).
@@ -77,7 +77,7 @@
 
 ## 📞 Официальные контакты и покупка
 
-- **Официальный сайт**: [https://sj.360tgpro.com/](https://sj.360tgpro.com/)
+- **Официальный сайт**: [https://www.360tgpro.com/](https://www.360tgpro.com/)
 - **Официальный канал Telegram**: [@tg360x](https://t.me/tg360x)
 - **Поддержка**: [@tg360x2](https://t.me/tg360x2)
 - **Бот автопокупки**: [@tg360xbot](https://t.me/tg360xbot)
