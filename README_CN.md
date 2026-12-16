@@ -1,6 +1,6 @@
 <div align="center">
 
-# 360TG Pro v3.2.2（360TG管家）— Telegram 电报群发助手 · 营销工具 · 账号格式转换
+# 360TG Pro（360TG管家）— Telegram 电报群发助手 · 营销工具 · 账号格式转换
 
 **支持多开 · 极致轻量化 · 省流量 · 1:1 官方客户端模拟防封控**
 
@@ -8,7 +8,7 @@
 
 [![官方网站](https://img.shields.io/badge/官方网站-www.360tgpro.com-111827?logo=googlechrome&logoColor=white)](https://www.360tgpro.com/)
 [![Platform](https://img.shields.io/badge/运行平台-Windows%2064位绿色版-0078D6?logo=windows)](../../releases)
-[![Version](https://img.shields.io/badge/当前版本-v3.2.2-blue)](../../releases)
+[![最新版本](https://img.shields.io/github/v/release/Sevenzhi/360TGpro?label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC&color=blue)](../../releases/latest)
 [![Release](https://img.shields.io/badge/下载地址-GitHub%20Releases-2ea44f?logo=github)](../../releases)
 [![Telegram 频道](https://img.shields.io/badge/官方频道-%40tg360x-26A5E4?logo=telegram)](https://t.me/tg360x)
 [![Telegram 客服](https://img.shields.io/badge/联系客服-%40tg360x2-26A5E4?logo=telegram)](https://t.me/tg360x2)
@@ -18,9 +18,9 @@
 
 ---
 
-## 🖥️ 360TG Pro v3.2.2（360TG管家）软件界面预览
+## 🖥️ 360TG Pro（360TG管家）软件界面预览
 
-![360TG管家 v3.2.2 Telegram电报群发助手与多账号管理界面](./assets/preview_cn.jpg)
+![360 TG管家 Telegram电报群发助手与多账号管理界面](./assets/preview_cn.jpg)
 
 ---
 
@@ -55,7 +55,7 @@
 
 ## 📥 下载与快速上手（Windows 64位免安装绿色版）
 
-1. 前往本仓库右侧 [**Releases**](../../releases) 下载最新 `360TG Pro v3.2.2` 绿色压缩包。
+1. 前往本仓库右侧 [**Releases**](../../releases) 下载最新 `360TG Pro` 绿色压缩包。
 2. **完整解压**到非系统盘（如 `D:\360TGPro\`），切勿在压缩包预览窗口内直接双击运行。
 3. 双击主程序即可启动（免安装 Python / Node.js，开箱即用）。
 4. 查看完整操作教程：[**小白快速上手指南 (中文)**](./docs/GUIDE_CN.md) | [**User Guide (EN)**](./docs/GUIDE_EN.md)。

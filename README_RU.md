@@ -1,6 +1,6 @@
 <div align="center">
 
-# 360TG Pro v3.2.2 — Комбайн для Telegram: Рассылка, Инвайтер, Парсер и Конвертер TData/Session
+# 360TG Pro — Комбайн для Telegram: Рассылка, Инвайтер, Парсер и Конвертер TData/Session
 
 **Мультиаккаунт · Максимальная производительность · Экономия трафика · Эмуляция официального клиента 1:1**
 
@@ -8,7 +8,7 @@
 
 [![Website](https://img.shields.io/badge/Официальный%20сайт-www.360tgpro.com-111827?logo=googlechrome&logoColor=white)](https://www.360tgpro.com/)
 [![Platform](https://img.shields.io/badge/Платформа-Windows%2064--bit%20Portable-0078D6?logo=windows)](../../releases)
-[![Version](https://img.shields.io/badge/Версия-v3.2.2-blue)](../../releases)
+[![Версия](https://img.shields.io/github/v/release/Sevenzhi/360TGpro?label=%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=blue)](../../releases/latest)
 [![Release](https://img.shields.io/badge/Скачать-GitHub%20Releases-2ea44f?logo=github)](../../releases)
 [![Telegram Channel](https://img.shields.io/badge/Канал%20TG-%40tg360x-26A5E4?logo=telegram)](https://t.me/tg360x)
 [![Support](https://img.shields.io/badge/Поддержка-%40tg360x2-26A5E4?logo=telegram)](https://t.me/tg360x2)
@@ -18,9 +18,9 @@
 
 ---
 
-## 🖥️ Интерфейс 360TG Pro v3.2.2
+## 🖥️ Интерфейс 360TG Pro
 
-![360TG Pro v3.2.2 Telegram Рассылка Инвайтер Парсер Интерфейс](./assets/preview_en.jpg)
+![360TG Pro Telegram Рассылка Инвайтер Парсер Интерфейс](./assets/preview_en.jpg)
 
 ---
 
@@ -55,7 +55,7 @@
 
 ## 📥 Скачивание и быстрый старт (Windows 64-bit Portable)
 
-1. Перейдите в [**GitHub Releases**](../../releases) и скачайте архив `360TG Pro v3.2.2`.
+1. Перейдите в [**GitHub Releases**](../../releases) и скачайте архив `360TG Pro`.
 2. **Полностью распакуйте архив** в отдельную папку (например, `D:\360TGPro\`) — не запускайте программу прямо из окна архиватора.
 3. Запустите исполняемый файл (установка Python или Node.js не требуется).
 4. Подробное руководство: [**User Guide (EN)**](./docs/GUIDE_EN.md) | [**新手使用指南 (中文)**](./docs/GUIDE_CN.md).
